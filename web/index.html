@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Ankit Kumar | Portfolio with an AI agent</title>
+  <meta name="description" content="Ankit Kumar, Data Analyst at Google. Software, AI and data work, with a personal AI agent you can question or give a job description to.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Meet Ankit Kumar and his AI agent">
+  <meta property="og:description" content="Ask about his work, or paste a job description to check the fit.">
+  <!-- After deploying, replace YOUR-SITE with your real address so link previews show the image. -->
+  <meta property="og:image" content="https://YOUR-SITE.vercel.app/assets/og.png">
+  <meta name="theme-color" content="#3b2bc4">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%232f55d4'/%3E%3Cstop offset='.55' stop-color='%237657d6'/%3E%3Cstop offset='1' stop-color='%23d4608c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='13' font-weight='700' fill='white' text-anchor='middle'%3EAK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <main class="portfolio" id="portfolio">
+    <div class="sheet">
+      <header class="hero">
+        <div class="cover" aria-hidden="true"><img src="assets/cover.jpg" alt="" onerror="this.remove()"></div>
+        <div class="hero-body">
+          <div class="intro">
+            <h1>Ankit Kumar</h1>
+            <p class="headline" id="headline">I build software and turn data into decisions.</p>
+            <p class="current" id="current">Data Analyst at Google, Gurugram, India</p>
+          </div>
+          <div class="portrait">
+            <div class="avatar"><span>AK</span><img src="assets/photo.jpg" alt="Photo of Ankit Kumar" onerror="this.remove()"></div>
+          </div>
+          <nav class="links" id="links" aria-label="Contact and profiles"></nav>
+        </div>
+      </header>
+
+      <ul class="highlights" id="highlights"></ul>
+
+      <section class="lens">
+        <div class="segmented" id="views" role="group" aria-label="Choose which side of his work to see"></div>
+        <p id="summary" class="summary">Loading…</p>
+        <a id="resume" class="button solid" download>Download resume</a>
+      </section>
+
+      <section><h2>Experience</h2><div class="timeline" id="experience"></div></section>
+      <section><h2>Projects</h2><div class="projects" id="projects"></div></section>
+      <section><h2>Skills</h2><dl class="skills" id="skills"></dl></section>
+      <section><h2>Education</h2><div id="education"></div></section>
+      <section><h2>Achievements and certifications</h2><ul class="plain" id="achievements"></ul></section>
+      <section><h2>Open to roles in</h2><ul class="tags" id="roles"></ul></section>
+
+      <noscript><p>Please turn on JavaScript to see the portfolio, or email ak8415129@gmail.com.</p></noscript>
+    </div>
+  </main>
+
+  <aside class="chat" id="chat" aria-label="Meet Ankit, personal AI agent">
+    <header class="chat-head">
+      <div class="avatar small"><span>AK</span><img src="assets/photo.jpg" alt="" onerror="this.remove()"></div>
+      <div class="chat-title">
+        <h2>Meet Ankit</h2>
+        <p>His personal AI agent</p>
+      </div>
+      <button type="button" class="quiet" id="reset" hidden>New chat</button>
+      <button type="button" class="quiet close" id="close" aria-label="Close chat">Close</button>
+    </header>
+
+    <div class="stream" id="stream">
+      <div class="welcome" id="welcome">
+        <h3>Ask me anything about Ankit’s work.</h3>
+        <p>Or paste a job description and see how well he matches, requirement by requirement.</p>
+        <button type="button" class="fit-entry" id="fitEntry">
+          <strong>Check job fit</strong>
+          <span>Paste a job description, get a score and the gaps</span>
+        </button>
+        <div class="suggestions" id="suggestions"></div>
+      </div>
+      <div class="messages" id="messages" aria-live="polite"></div>
+    </div>
+
+    <form class="composer" id="composer">
+      <div class="segmented compact" role="group" aria-label="What do you want to do?">
+        <button type="button" data-mode="ask" aria-pressed="true">Ask a question</button>
+        <button type="button" data-mode="fit" aria-pressed="false">Check job fit</button>
+      </div>
+      <div class="box">
+        <label for="input" class="sr">Your message</label>
+        <textarea id="input" rows="1" maxlength="20000" placeholder="Ask about his work"></textarea>
+        <button type="submit" id="send" class="send" aria-label="Send">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <p class="fine">AI can make mistakes. Messages are processed by Groq; please don’t share private data.</p>
+    </form>
+  </aside>
+
+  <button type="button" class="fab" id="fab" aria-controls="chat" aria-expanded="false">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z" fill="currentColor"/></svg>
+    Ask my AI
+  </button>
+
+  <script src="app.js"></script>
+</body>
+</html>

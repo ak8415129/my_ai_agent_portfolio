@@ -1,0 +1,193 @@
+{
+  "basics": {
+    "name": "Ankit Kumar",
+    "headline": "I build software and turn data into decisions.",
+    "current": "Data Analyst at Google",
+    "location": "Gurugram, India",
+    "email": "ak8415129@gmail.com",
+    "career_start": "2025-02",
+    "links": {
+      "LinkedIn": "https://linkedin.com/in/ankit-kumar-52449b206",
+      "GitHub": "https://github.com/ak8415129",
+      "LeetCode": "https://leetcode.com/u/ak8415129/"
+    },
+    "open_to": [
+      "Software Developer",
+      "AI Engineer",
+      "Data Analyst",
+      "Business Analyst",
+      "Data Scientist",
+      "Data Engineer"
+    ],
+    "highlights": [
+      "500+ LeetCode problems solved",
+      "8.96 CGPA, B.Tech Computer Science",
+      "2 Google Peer Bonuses"
+    ]
+  },
+
+  "views": {
+    "software": {
+      "label": "Software and AI",
+      "summary": "Computer Science graduate working at Google. I build self-serve web tools, automation and LLM-powered features that remove hours of manual work.",
+      "resume": "/resumes/Ankit_Kumar_Software_Resume.pdf"
+    },
+    "data": {
+      "label": "Data and analytics",
+      "summary": "At Google I work with SQL, BigQuery and Looker Studio to find revenue opportunities for app publishers and turn them into clear business recommendations.",
+      "resume": "/resumes/Ankit_Kumar_Data_Resume.pdf"
+    }
+  },
+
+  "experience": [
+    {
+      "company": "Google",
+      "title": "Data Analyst",
+      "location": "Gurugram",
+      "period": "April 2025 to present",
+      "points": {
+        "software": [
+          "Built and deployed self-serve full-stack apps (Apps Script, HTML/CSS, Python) that automate publisher yield optimization across 30+ mobile apps, cutting execution time by 90%+ (30 minutes to 2 minutes).",
+          "Built an event registration web app (HTML, CSS, JavaScript, Vercel) with GA4 telemetry for a Google developer activation at IIT Bombay: 1,200+ unique users and 750+ registrations.",
+          "Built a CRM automation platform: daily SQL ETL pipeline, role-based web portal, Chrome Extension (Manifest V3, Salesforce REST API) and alerting engine with audit logs. Weekly CRM cleanup fell from 20 minutes to 1.",
+          "Created reusable AI agent skills and workflows (LLM, prompt engineering) for SQL generation, dashboards and ad delivery troubleshooting, adopted by 5 teammates.",
+          "Debugged mobile ad request flows through HTTP log analysis, fixed app crashes and raised ad show rates by 10 to 20%."
+        ],
+        "data": [
+          "Technical and strategy partner for a portfolio of top 10 tail app publishers, helping scale apps to millions of users and grow revenue by up to 50%.",
+          "Built dashboards (BigQuery, Looker Studio, Google Sheets) tracking revenue vs. target, match rate and eCPM by app, country and ad format, with a 30-day revenue forecast.",
+          "Benchmarked 50,000+ apps across India, China and Vietnam with SQL and Python, deriving 15+ custom KPIs to surface revenue gaps for Indian publishers.",
+          "Sized $648K+ in annualized revenue uplift from new ad placements, built the business cases, and recommended 3 ad networks that now contribute 23.5% of a partner's revenue.",
+          "Worked with Sales, gTech, Google Play and Policy teams to resolve CRM data issues, mitigate an 80% partner revenue risk and raise ad show rates by 10 to 20%.",
+          "Automated SQL generation and A/B test reporting (Apps Script, Python, SQL ETL, LLM agent skills), cutting report time from 30 minutes to 2 across 30+ apps."
+        ]
+      }
+    },
+    {
+      "company": "Indegene",
+      "title": "Software Engineer",
+      "location": "Bengaluru",
+      "period": "February 2025 to March 2025",
+      "points": {
+        "software": [
+          "Configured GA4 event tracking and built custom reports on user behavior, acquisition channels and conversion rates.",
+          "Implemented Google Tag Manager tags, ran QA on tracking accuracy and shipped frontend fixes that improved site performance."
+        ],
+        "data": [
+          "Configured GA4 event tracking for 10+ healthcare clients and built funnel reports to find drop-off points.",
+          "Implemented Google Tag Manager tags and validated tracking accuracy through QA testing."
+        ]
+      }
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "Khetly, a farmland marketplace",
+      "view": "software",
+      "stack": ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Prisma", "JWT"],
+      "points": [
+        "Full-stack marketplace serving 50+ active users with dual-token JWT auth and server-side Firebase verification.",
+        "PostgreSQL schema with Prisma, REST middleware with role-based access for 3 roles, audit logging and central error handling.",
+        "RAG-based AI chat assistant on the Groq API at zero inference cost."
+      ],
+      "links": {
+        "Live site": "https://khetly-v2-web.vercel.app",
+        "Code": "https://github.com/ak8415129/Khetly-v2"
+      }
+    },
+    {
+      "name": "AQI prediction for Indian cities",
+      "view": "data",
+      "stack": ["Python", "Pandas", "Scikit-learn", "TensorFlow", "Gemini API"],
+      "points": [
+        "Analyzed 235,000+ daily air quality records from 290+ cities and 10,000+ labelled photos; found winter air is 2.4x more polluted than monsoon air.",
+        "Gradient boosting model predicts AQI within one category 96% of the time on a held-out year, plus a CNN image model using transfer learning.",
+        "Deployed a web app with a Gemini-powered chat that explains each prediction as plain-language health advice."
+      ],
+      "links": {}
+    },
+    {
+      "name": "Product analytics and user engagement",
+      "view": "data",
+      "stack": ["Python", "MySQL", "SQL", "Data visualization"],
+      "points": [
+        "Data pipeline processing 100K+ user events.",
+        "SQL analysis of DAU, funnel conversion and cohort retention that identified a 25 to 30% drop-off between product view and add-to-cart, with recommendations."
+      ],
+      "links": {
+        "Presentation": "https://docs.google.com/presentation/d/1lU41FnUiCGNs5lx19XhXWl3CAu2qogNcf3HffX6oTic/edit",
+        "Code": "https://github.com/ak8415129/Product-Analytics-User-Engagement-Analysis"
+      }
+    },
+    {
+      "name": "Hackathons",
+      "view": "software",
+      "stack": ["React", "Node.js", "Gemini"],
+      "points": [
+        "ReCircuit AI: e-waste triage web app with a safety rule engine. Top 3 of 50+ teams.",
+        "My Mode (Zomato SDL Hackathon): AI-powered filter synced across 3 apps, built in 24 hours."
+      ],
+      "links": {}
+    }
+  ],
+
+  "skills": {
+    "software": {
+      "Languages": ["C++", "Python", "SQL", "JavaScript", "TypeScript", "HTML/CSS"],
+      "Computer science": ["Data structures and algorithms", "OOP", "Software engineering", "System design", "Computer networks", "DBMS", "Operating systems"],
+      "Web": ["React.js", "Node.js", "Express.js", "REST APIs", "PostgreSQL", "Prisma", "Firebase Studio", "Google Apps Script"],
+      "AI and ML": ["ML algorithms", "LangChain", "LLM APIs", "RAG pipelines", "Vector databases", "Prompt engineering"],
+      "Data": ["BigQuery", "MySQL", "Power BI", "GA4", "Google Tag Manager", "ETL pipelines"],
+      "Tools": ["Git", "GitHub", "Linux", "VS Code", "Google Cloud", "Vercel", "Render", "Supabase"]
+    },
+    "data": {
+      "Languages": ["Python", "SQL (BigQuery, MySQL)", "JavaScript", "Google Apps Script", "C++", "HTML/CSS"],
+      "Analytics and BI": ["Looker Studio", "Power BI", "Tableau", "Excel and Google Sheets", "Forecasting", "GA4", "Google Tag Manager"],
+      "Data science": ["Pandas", "NumPy", "Scikit-learn", "TensorFlow", "Statistics", "Machine learning", "A/B testing", "Cohort analysis"],
+      "Business": ["Opportunity sizing", "Business cases", "Market benchmarking", "Funnel analysis", "Stakeholder management"],
+      "AI and automation": ["ETL pipelines", "LLM and RAG workflows", "Gemini API", "React.js", "REST APIs", "Git", "Jupyter"]
+    }
+  },
+
+  "education": {
+    "school": "KIIT University, Bhubaneswar",
+    "degree": "B.Tech in Computer Science Engineering",
+    "period": "September 2020 to July 2024",
+    "score": "8.96 / 10 CGPA"
+  },
+
+  "achievements": [
+    "500+ LeetCode problems solved across data structures, algorithms and SQL.",
+    "2 Google Peer Bonuses for leading site-wide events (Mélange, 5K Run).",
+    "Mentored students through the Google gServ NGO program."
+  ],
+
+  "certifications": [
+    { "name": "Google Data Analytics Professional Certificate (Coursera)", "url": "https://www.coursera.org/professional-certificates/google-data-analytics" },
+    { "name": "Google AI Essentials (Coursera)", "url": "https://www.coursera.org/learn/google-ai-essentials" },
+    { "name": "The Complete Web Development Bootcamp (Udemy)", "url": "https://www.udemy.com/course/the-complete-web-development-bootcamp/" }
+  ],
+
+  "agent": {
+    "extra_facts": [],
+    "suggestions": [
+      {
+        "question": "Give me a 30-second summary",
+        "answer": "**Ankit Kumar** is a Data Analyst at Google in Gurugram with a B.Tech in Computer Science (8.96 CGPA).\n\n- **Software:** built self-serve web apps, a CRM automation platform and a Chrome extension\n- **Data:** SQL, BigQuery and Looker Studio work on app monetization and opportunity sizing\n- **AI:** LLM agent skills used by teammates, plus RAG and ML projects\n\nAsk about any of these, or paste a job description to check the fit."
+      },
+      {
+        "question": "What has he built at Google?",
+        "answer": "- Self-serve apps for publisher yield optimization across 30+ mobile apps (30 minutes down to 2)\n- A CRM automation platform with a SQL ETL pipeline, web portal and Chrome extension\n- An event registration web app that served 1,200+ users\n- Dashboards tracking revenue, match rate and eCPM with a 30-day forecast\n- AI agent skills for SQL and dashboard generation, adopted by 5 teammates"
+      },
+      {
+        "question": "What is his AI experience?",
+        "answer": "- **At Google:** reusable LLM agent skills and workflows for SQL construction, dashboards and ad delivery troubleshooting\n- **Khetly:** a RAG-based chat assistant on the Groq API\n- **AQI prediction:** gradient boosting and CNN models, with a Gemini chat interface\n- **Hackathons:** ReCircuit AI placed in the top 3 of 50+ teams\n\nThis assistant you are using is also part of his portfolio."
+      },
+      {
+        "question": "How can I contact him?",
+        "answer": "Email **ak8415129@gmail.com** or message him on [LinkedIn](https://linkedin.com/in/ankit-kumar-52449b206). You can also download either version of his resume from this page."
+      }
+    ]
+  }
+}
